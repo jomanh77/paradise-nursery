@@ -1,0 +1,14 @@
+.landing-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  color: white;
+  text-align: center;
+  background-color: #193b2c;
+  background-image: linear-gradient(rgba(12, 34, 23, 0.65), rgba(12, 34, 23, 0.65)),
+    url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1800&q=85');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
