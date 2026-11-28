@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: #203528; background: #f5f7f1; }
+button { border: 0; border-radius: .5rem; background: #256447; color: white; padding: .6rem 1rem; font: inherit; cursor: pointer; }
+button:disabled { cursor: default; opacity: .65; }
+button:focus-visible { outline: 3px solid #d99426; outline-offset: 3px; }
+.hero-content { max-width: 44rem; }
+.hero-content h1 { font-size: clamp(2.5rem, 7vw, 5rem); margin: 0 0 1rem; }
+.about-us { margin-top: 2rem; }
+.shop-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem max(1rem, 5vw); background: #dcead8; }
+.shop-content { max-width: 70rem; margin: auto; padding: 1.5rem; }
+.plant-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 1rem; }
+.plant-card, .cart-row { border-radius: .75rem; padding: 1rem; background: white; border: 1px solid #dce6d8; }
+.plant-card img { display: block; width: 100%; height: 12rem; object-fit: contain; background: #f4f5ef; }
+.cart-row { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1rem; }
+.cart-row img { width: min(8rem, 28%); aspect-ratio: 1; object-fit: contain; }
+.cart-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
